@@ -1,4 +1,4 @@
-# Self-Pruning Neural Network
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/cb177702-0d98-4d59-a60a-98aa5eafacb0" /># Self-Pruning Neural Network
 
 ## Overview
 This project implements a self-pruning neural network for CIFAR-10 image classification.  
@@ -34,7 +34,8 @@ Sparsity loss pushes gate values toward zero, enabling pruning.
 ---
 
 ## Gate Distribution
-![Gate Distribution](gate_distribution.png)
+![Gate Distribution](<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/7e0537a2-cd37-4278-bb1c-fedffbbea5fe" />
+)
 
 ---
 
